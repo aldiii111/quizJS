@@ -32,3 +32,10 @@ while(i !== "q") {
     }
     alert(`total jawaban anda adalah ${jawaban.length} poin`)
 }
+
+const body = document.body
+
+const newText = document.createElement('h1')
+newText.innerHTML = "<marquee>testtttttt</marquee>"
+
+body.append(newText)
